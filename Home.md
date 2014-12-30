@@ -21,7 +21,7 @@ Si svilupperà quindi una portlet sul control panel che consente la configurazio
 
 2. Si invoca la creazione di un BackgroundTask passando i parametri da utilizzare per l'importazione e la classe che implementa il codice di importazione. 
 
-3. Il metodo _execute_ di NotesAttachmentTaskExecutor.class contiene il codice che verrà eseguito per importare i documenti.
+3. Il metodo _execute_ di [NotesAttachmentTaskExecutor.class](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/docroot/WEB-INF/src/com/fmdp/bulk/domino/NotesAttachmentTaskExecutor.java) contiene il codice che verrà eseguito per importare i documenti.
 
 4. Ad ogni documento importato vengono aggiornati alcuni contatori all'interno di un'apposita bean che viene poi inviata come messaggio alla destinazione BACKGROUND_TASK_STATUS
 
