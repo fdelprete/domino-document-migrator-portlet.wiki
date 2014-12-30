@@ -1,12 +1,12 @@
 ## Ambito
-Progetto di migrazione di un portale costruito con la tecnologia Xpages di IBM Lotus Domino ad un portale basato su Liferay.
+Progetto di migrazione di un portale costruito con la tecnologia xPages di IBM Lotus Domino ad un portale basato su Liferay.
 
 ## Requisiti
-I documenti gestiti sulla piataforma Lotus Domino devono essere migrati su Liferay.
+I documenti gestiti sulla piattaforma Lotus Domino devono essere migrati su Liferay.
 
 Occorre importare nella libreria standard Documents And Media di Liferay una serie di documenti di vario tipo (pdf, file di office, immagini, filmati, ecc) gestiti all'interno di database Lotus Notes.
 
-I documenti sono molto numerosi e inoltre contengono aluni metadata che si vogliono conservare (descrizioni, titoli, tags, categorie, ecc.)
+I documenti sono molto numerosi e inoltre contengono alcuni metadata che si vogliono conservare (descrizioni, titoli, tags, categorie, ecc.)
 
 ## Soluzione proposta
 Vista la mole di documenti da importare si è deciso di adottare una procedura asincrona.
@@ -17,7 +17,7 @@ Si svilupperà quindi una portlet sul control panel che consente la configurazio
 
 ## Macro step
 
-1. Si definiscono i parametri di configurazione del task di importazione (accesso al server Domino, database Notes, vista che seleziona i documenti da importare, campo di tipo Notes Rich Text contenente gli allegati che si dovranno imporatre, ecc).
+1. Si definiscono i parametri di configurazione del task di importazione (accesso al server Domino, database Notes, vista che seleziona i documenti da importare, campo di tipo Notes Rich Text contenente gli allegati che si dovranno importare, ecc).
 
 2. Si invoca la creazione di un BackgroundTask passando i parametri da utilizzare per l'importazione e la classe che implementa il codice di importazione. 
 
