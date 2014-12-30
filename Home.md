@@ -29,4 +29,4 @@ Si svilupperà quindi una portlet sul control panel che consente la configurazio
 
 ## La pagina principale della portlet: view.jsp
 
-[Descrizione della pagina view.jsp](view_jsp)
+[Descrizione della pagina view.jsp](La pagina view.jsp)
