@@ -2,7 +2,7 @@ Nel primo tab una serie di sezioni espandibili consente di impostare e avviare i
 
 ## Domino server connection
 
-[Figura 4 - La sezione Domino server connection](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/wiki-images/image007.png)
+![Figura 4 - La sezione Domino server connection](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/wiki-images/image007.png)
 Figura 4 - La sezione Domino server connection
 
 Qui definisco il server domino e le credenziali per accedere allo stesso (username e password).
@@ -15,7 +15,7 @@ E’ possibile verificare l’effettiva connessione con il server remoto facendo
 
 ## Domino database setup
 
-[Figura 5 - La sezione Domino database setup](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/wiki-images/image009.png)
+![Figura 5 - La sezione Domino database setup](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/wiki-images/image009.png)
 Figura 5 - La sezione Domino database setup
 
 Qui definisco:
@@ -32,14 +32,14 @@ Il test prova anche a verificare l’esistenza del campo indicato, ma solo nel p
 
 ## Documents and Media
 
-[Figura 6 - La sezione Documents and Media](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/wiki-images/image011.png)
+![Figura 6 - La sezione Documents and Media](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/wiki-images/image011.png)
 Figura 6 - La sezione Documents and Media
 
 Qui posso selezionare la cartella della libreria Document and Media su cui andrò a memorizzare i file estratti dal database Notes.
 
 ## Categories and tags extraction
 
-[Figura 7 - La sezione Categories and tags extraction](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/wiki-images/image013.png)
+![Figura 7 - La sezione Categories and tags extraction](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/wiki-images/image013.png)
 Figura 7 - La sezione Categories and tags extraction
 
 Qui posso abilitare l’estrazione di eventuali tag [ e categorie: to do] indicando quale campo del documento Notes li contiene.
@@ -48,7 +48,7 @@ Il campo dovrà essere o un campo di testo semplice (un solo tag) o un campo tes
 
 ## Background task execution
 
-[Figura 8 - La sezione Background task execution e il pulsante per la validazione ed il salvataggio dei parametri di configurazione](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/wiki-images/image015.png)
+![Figura 8 - La sezione Background task execution e il pulsante per la validazione ed il salvataggio dei parametri di configurazione](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/wiki-images/image015.png)
 Figura 8 - La sezione Background task execution e il pulsante per la validazione ed il salvataggio dei parametri di configurazione
 
 Qui tramite il pulsante “**Start the import task**” posso avviare l’esecuzione in background del task di importazione.
