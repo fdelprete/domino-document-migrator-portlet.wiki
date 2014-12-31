@@ -22,5 +22,5 @@ Il pulsante "Start the import task" della pagina view.jsp è un button così def
 > 							disabled="<%=!isConfigValid%>" />
 > 					</aui:button-row>
 
-Se la configurazione non è stata validata il button rimane disabled, altrimenti verrà eseguita l'azione **startTask** definita nella actionURL della portlet class  [com.fmdp.domino_migrator.portlet.DominoDocMigPortlet](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/docroot/WEB-INF/src/com/fmdp/domino_migrator/portlet/DominoDocMigPortlet.java)
+Se la configurazione non è stata validata il button rimane disabled, altrimenti verrà eseguita [l'azione **startTask**](L'azione startTask) definita nella actionURL della portlet class  [com.fmdp.domino_migrator.portlet.DominoDocMigPortlet](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/docroot/WEB-INF/src/com/fmdp/domino_migrator/portlet/DominoDocMigPortlet.java)
 
