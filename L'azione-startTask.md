@@ -1,3 +1,9 @@
+Tale azione è definita nella portlet class  [com.fmdp.domino_migrator.portlet.DominoDocMigPortlet](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/docroot/WEB-INF/src/com/fmdp/domino_migrator/portlet/DominoDocMigPortlet.java)
+
+> 	public void startTask(javax.portlet.ActionRequest actionRequest,
+> 			javax.portlet.ActionResponse actionResponse)
+> 			throws PortletException, IOException 
+
 Qui vengono lette le preferences memorizzate dalla validazione 
 
 >		PortletPreferences preferences = actionRequest.getPreferences();
