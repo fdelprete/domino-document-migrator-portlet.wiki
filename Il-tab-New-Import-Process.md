@@ -51,7 +51,7 @@ Il campo dovrà essere o un campo di testo semplice (un solo tag) o un campo tes
 ![Figura 8 - La sezione Background task execution e il pulsante per la validazione ed il salvataggio dei parametri di configurazione](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/wiki-images/image015.png)
 Figura 8 - La sezione Background task execution e il pulsante per la validazione ed il salvataggio dei parametri di configurazione
 
-Qui tramite il pulsante “**Start the import task**” posso avviare l’esecuzione in background del task di importazione.
+Qui tramite il pulsante “**[Start the import task](Start the import task)**” posso avviare l’esecuzione in background del task di importazione.
 
 Se il pulsante non è attivo devo prima fare click su “**[Validate and save](Validate and save)**”.
 
