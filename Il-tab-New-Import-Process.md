@@ -53,6 +53,6 @@ Figura 8 - La sezione Background task execution e il pulsante per la validazione
 
 Qui tramite il pulsante “**Start the import task**” posso avviare l’esecuzione in background del task di importazione.
 
-Se il pulsante non è attivo devo prima fare click su “**Validate and save**”.
+Se il pulsante non è attivo devo prima fare click su “**[Validate and save](Validate and save)**”.
 
 L’action collegata, verificherà la correttezza dei dati inseriti (accesso al server, accesso al database, esistenza della vista) e salverà tali parametri nelle preferenze della portlet.
