@@ -11,9 +11,9 @@ E' associato a questo actionUrl
 > 				value="saveDominoConfig" />
 > 		</portlet:actionURL>
 
-Il file portlet.xml definisce la portlet class
+Il file portlet.xml definisce la portlet class [com.fmdp.domino_migrator.portlet.DominoDocMigPortlet](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/docroot/WEB-INF/src/com/fmdp/domino_migrator/portlet/DominoDocMigPortlet.java)
 
-> 		<portlet-class>[com.fmdp.domino_migrator.portlet.DominoDocMigPortlet](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/docroot/WEB-INF/src/com/fmdp/domino_migrator/portlet/DominoDocMigPortlet.java)</portlet-class>
+> 		<portlet-class>com.fmdp.domino_migrator.portlet.DominoDocMigPortlet</portlet-class>
 
 in cui troviamo la nostra 
 
