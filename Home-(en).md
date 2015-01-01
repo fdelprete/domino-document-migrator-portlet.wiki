@@ -1,6 +1,6 @@
 ## Scope
 
-A project on migration of a portal built with XPages  (a technology of IBM Lotus Domino) to a portal based on Liferay .
+A migration project of a portal built with XPages  (a technology of IBM Lotus Domino) to a portal based on Liferay.
 
 ## Requirements
 
