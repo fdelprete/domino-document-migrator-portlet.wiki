@@ -18,7 +18,7 @@ In the latest version of Liferay 6.2 you have available the new framework of the
 
 We will develop a portlet on the control panel that allows the configuration of the import task, the launch of the same task, its performance and its monitoring.
 
-Main steps
+## Main steps
 
 1. We define the configuration parameters for the import task (access parameters to the Domino server, Notes database, view that selects the documents to be imported, the Notes Rich Text field containing attachments that you have to import, etc. ) .
 
