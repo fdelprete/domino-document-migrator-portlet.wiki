@@ -37,6 +37,10 @@ Figura 6 - La sezione Documents and Media
 
 Qui posso selezionare la cartella della libreria Document and Media su cui andrò a memorizzare i file estratti dal database Notes.
 
+## File Description
+
+TO DO
+
 ## Categories and tags extraction
 
 ![Figura 7 - La sezione Categories and tags extraction](https://github.com/fdelprete/domino-document-migrator-portlet/blob/master/wiki-images/image013.png)
@@ -45,6 +49,8 @@ Figura 7 - La sezione Categories and tags extraction
 Qui posso abilitare l’estrazione di eventuali tag [ e categorie: to do] indicando quale campo del documento Notes li contiene.
 
 Il campo dovrà essere o un campo di testo semplice (un solo tag) o un campo testo a valori multipli (in cui ogni valore rappresenta un tag).
+
+TO DO: added the categories extraction parameters
 
 ## Background task execution
 
